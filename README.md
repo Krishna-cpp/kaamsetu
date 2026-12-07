@@ -6,7 +6,7 @@
 **Work, found by voice, within walking distance.**
 
 A voice-first, multilingual, hyper-local job network for India's informal workers.<br/>
-Workers join with a **Telegram voice note** or a **phone call**. Employers **speak** a job. Matches are **ranked, explained, and announced out loud** in the worker's own language.
+Workers join with a **Telegram voice note** or a **phone call**. Employers **speak** a job . Matches are **ranked, explained, and announced out loud** in the worker's own language.
 
 Devnovate Ideathon 2026 · Track 4 (Mystery Track "UnlockED") · Problem 3 · **Team Meteora**
 
